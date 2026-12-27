@@ -9,28 +9,85 @@
 <body>
 <main>
 <h1>Privacy policy</h1>
-<p class="meta">Router Manager for Android · Effective 19 December 2026</p>
+<p class="meta">Router Manager for Android · Effective 28 December 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> Router Manager talks to your router directly on your home network. Your router's address and login, your device list and your Wi-Fi names stay on your phone and are never sent to us. An account is optional. Crash reports are sent only if you allow them. There are no ads, and we never sell your data.</p>
+<p><strong>In short:</strong> Router Manager talks to your router directly on your home network. Your router's address and login, your device list and your Wi-Fi names are never sent to us. The app does send a few technical details, such as a random installation ID, to the services that run app updates and purchases. Crash reports are sent only if you allow them, and an account is optional. There are no ads, and we never sell your data.</p>
 </div>
 
 <h2>What stays on your phone</h2>
 <p>To show and control the devices on your network, the app connects to your router over your local network. The following is kept only on your phone and is never sent to us or to anyone else:</p>
 <ul>
-<li>your router's address, username and password. If you choose "Remember on this phone", the login is stored encrypted, in storage protected by the Android Keystore;</li>
+<li>your router's address, username and password. The app sends the login only to your router, to sign in. It is saved only if you choose "Remember on this phone", and then it is encrypted, in storage protected by the Android Keystore;</li>
+<li>Wi-Fi passwords you set or type in the app, encrypted in the same way;</li>
 <li>the list of devices on your network, their addresses and the names you give them;</li>
-<li>Wi-Fi names and any other information read from your router.</li>
+<li>Wi-Fi names and any other information read from your router;</li>
+<li>your last 50 speed test results, with the name of your internet provider but without your IP address.</li>
 </ul>
 
+<h2>Location permission</h2>
+<p>Android lets an app read the name of the Wi-Fi network you are on only if it has the location permission. We ask for it for that reason. The app uses it to read two things about the Wi-Fi you are connected to:</p>
+<ul>
+<li>its name, to show it to you;</li>
+<li>your router's Wi-Fi hardware address, to warn you before you block the router itself.</li>
+</ul>
+<p>The app never reads your position and never uses the permission in the background. What it reads this way is not saved and not sent to anyone. The permission is optional: you can refuse it, or turn it off at any time in Android's settings for the app, and everything else still works.</p>
+
 <h2>What we collect</h2>
-<table>
-<tr><th>Data</th><th>When</th><th>Why</th></tr>
-<tr><td>Email address, sign-in times and an account ID</td><td>Only if you create an account. Accounts are optional, and every feature works without one.</td><td>To send you a one-time sign-in code and to keep your purchases when you reinstall or change phones.</td></tr>
-<tr><td>Purchase status (for example, whether Pro is active and until when)</td><td>If you buy, restore or redeem Pro.</td><td>To unlock the features you paid for. Payments are handled by Google Play; we never see your card or payment details.</td></tr>
-<tr><td>Crash reports: what went wrong in the app, app version, phone model, Android version and a crash-reporting installation ID</td><td>Only after you allow crash reports. They are off until you turn them on, and you can turn them off at any time in the app's Privacy screen.</td><td>To find and fix crashes. Reports are cleaned on your phone before they are sent: they never include passwords, Wi-Fi names, router or device addresses, or your email.</td></tr>
-</table>
-<p>We do not collect your location, contacts, photos, browsing history or any router data.</p>
+<p>We share this data only with the service providers named here, which process it for us. We never sell it or share it for advertising.</p>
+
+<h3>App settings from Firebase (everyone)</h3>
+<ul>
+<li><strong>What:</strong> a random Firebase installation ID, the app version, Android version, and your phone's language, country and time zone settings.</li>
+<li><strong>Why:</strong> the app asks Firebase Remote Config for one setting, the oldest app version that still works safely. If yours is older, the app asks you to update.</li>
+<li><strong>Who receives it:</strong> Google (Firebase).</li>
+<li><strong>How long:</strong> Google keeps the installation ID until we delete it, and then removes it within 180 days.</li>
+<li><strong>Opting out:</strong> there is no switch for this. Uninstalling the app stops it, and a new installation gets a new ID.</li>
+</ul>
+
+<h3>Purchases (everyone)</h3>
+<ul>
+<li><strong>What:</strong> a random, anonymous RevenueCat ID, when the app was last used, the app version, phone model, Android version, language, and the country your internet connection is in. If you buy or restore Pro, also the purchase record: what you bought, when, whether it is active, and Google Play's reference for it.</li>
+<li><strong>Why:</strong> to show prices, to check whether you have Pro and to unlock it. Google Play handles payments; we never see your card or payment details.</li>
+<li><strong>Who receives it:</strong> RevenueCat and Google Play.</li>
+<li><strong>How long:</strong> RevenueCat keeps it for us until we delete it. Google Play follows its own rules.</li>
+<li><strong>Opting out:</strong> the anonymous ID can't be switched off; uninstalling the app stops it. To have a purchase record deleted, email us your Google Play order number. If you never bought anything, nothing in the record tells us it is yours, so we can't look it up.</li>
+</ul>
+
+<h3>Crash reports (only if you allow them)</h3>
+<ul>
+<li><strong>What:</strong> what went wrong in the app, the app version, phone model and its state (such as free memory), Android version, and random installation IDs. Reports are cleaned on your phone before they are sent: passwords are removed, and Wi-Fi names, router and device addresses and email addresses are removed or replaced with short codes.</li>
+<li><strong>Why:</strong> to find and fix crashes.</li>
+<li><strong>Who receives it:</strong> Google (Firebase Crashlytics).</li>
+<li><strong>How long:</strong> 90 days, after which Google starts deleting them.</li>
+<li><strong>Opting out:</strong> they are off until you allow them. You can turn them off at any time in the app under Settings, Privacy.</li>
+</ul>
+
+<h3>Speed test (only when you run one)</h3>
+<ul>
+<li><strong>What:</strong> our test server sees your public IP address while the test runs, as any server you connect to does. From it, the server tells the app your internet provider's name and country, to show you. The rest of the test is random data.</li>
+<li><strong>Why:</strong> to measure your internet speed.</li>
+<li><strong>Who receives it:</strong> our server runs on Cloudflare's network.</li>
+<li><strong>How long:</strong> we store nothing and keep no logs.</li>
+<li><strong>Opting out:</strong> don't start a speed test. It never runs by itself.</li>
+</ul>
+
+<h3>Account (only if you sign in)</h3>
+<ul>
+<li><strong>What:</strong> your email address, sign-in times, an account ID and your Pro status. Accounts are optional and may not be offered in your version of the app.</li>
+<li><strong>Why:</strong> to send you a one-time sign-in code, and to keep your purchases when you reinstall or change phones.</li>
+<li><strong>Who receives it:</strong> Supabase, and RevenueCat (the account ID only).</li>
+<li><strong>How long:</strong> until you delete your account.</li>
+<li><strong>Opting out:</strong> don't sign in, or <a href="delete-account.html">delete your account</a> at any time.</li>
+</ul>
+
+<h2>What we never collect</h2>
+<ul>
+<li>Router usernames or passwords, or Wi-Fi passwords.</li>
+<li>Your Wi-Fi names, your device list or your devices' MAC addresses.</li>
+<li>The websites you visit or anything else about your browsing.</li>
+<li>Your phone's position, contacts, photos or files.</li>
+</ul>
 
 <h2>What we don't do</h2>
 <ul>
@@ -44,7 +101,9 @@
 <ul>
 <li><strong>Supabase</strong>: account sign-in and storage of your email and purchase status;</li>
 <li><strong>RevenueCat</strong> and <strong>Google Play</strong>: purchases and purchase status;</li>
-<li><strong>Firebase Crashlytics</strong> (Google): crash reports, only if you allow them.</li>
+<li><strong>Firebase Remote Config</strong> (Google): the app setting described above;</li>
+<li><strong>Firebase Crashlytics</strong> (Google): crash reports, only if you allow them;</li>
+<li><strong>Cloudflare</strong>: hosts our speed test server.</li>
 </ul>
 <p>We may disclose data if the law requires it.</p>
 
@@ -55,9 +114,8 @@
 <ul>
 <li><strong>Account data</strong> (email, account ID, purchase status) is kept until you delete your account. You can delete it in the app or by email; see <a href="delete-account.html">Delete your account</a>. Deleting your account removes your email and purchase status from our systems.</li>
 <li>If you redeemed a code, we keep a record that the code was used, without any link to you, so it cannot be used again.</li>
-<li><strong>Purchase records</strong> held by Google Play follow Google's own retention rules.</li>
-<li><strong>Crash reports</strong> are kept by Crashlytics for up to 90 days.</li>
-<li><strong>Data on your phone</strong> is removed when you use "Forget this router" or uninstall the app.</li>
+<li><strong>Everything else we collect</strong> is kept for the times given under "What we collect".</li>
+<li><strong>Data on your phone:</strong> "Forget this router" removes the router's address, its login, saved Wi-Fi passwords and the list of known devices. Names you gave to devices, speed test results and app settings stay until you uninstall the app or clear its data in Android's settings.</li>
 </ul>
 
 <h2>Children</h2>
@@ -67,7 +125,7 @@
 <p>If this policy changes, we will update this page and the date at the top.</p>
 
 <h2>Contact</h2>
-<p>Questions or requests: <a href="mailto:madscientist706@gmail.com">madscientist706@gmail.com</a></p>
+<p>Privacy questions or requests: <a href="mailto:madscientist706@gmail.com">madscientist706@gmail.com</a></p>
 
 <footer>Router Manager is an independent app. It is not affiliated with or endorsed by any router manufacturer.</footer>
 </main>
